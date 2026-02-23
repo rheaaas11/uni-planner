@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap');
+
+:root {
+    --bg: #f8f5f0;
+    --card: #ffffff;
+    --text: #3e2f26;
+    --border: #e5ded6;
+    --accent: #8b5e3c;
+}
+
+body.dark {
+    --bg: #1a1410;
+    --card: #241c17;
+    --text: #f3ede6;
+    --border: #3a2e26;
+    --accent: #c89b6d;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* HEADINGS */
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* TOGGLE */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+/* LAYOUT */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px;
+}
+
+/* CARD */
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #faf8f5;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+/* BUTTON */
+button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+td:last-child {
+    display: flex;
+    gap: 8px;
+}
+.section-header td {
+    font-weight: bold;
+    background: var(--input-bg);
+    color: var(--text);
+    padding-top: 18px;
+    font-size: 14px;
+}

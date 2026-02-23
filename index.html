@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Uni Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="themeToggle" class="theme-toggle">🌙 Dark Mode</button>
+
+<div class="container">
+
+    <h1>🎓 Uni Planner</h1>
+    
+
+    <!-- UAS -->
+    <div class="card">
+        <h2>📊 UAS Calculator</h2>
+
+        <div class="grid">
+            <select id="gp">
+                <option value="">GP</option>
+                <option value="10">A</option>
+                <option value="8">B</option>
+                <option value="6">C</option>
+                <option value="4">D</option>
+                <option value="2">E</option>
+                <option value="0">S/U</option>
+            </select>
+
+            <select id="h2_1">
+                <option value="">H2 Subject 1</option>
+                <option value="20">A</option>
+                <option value="16">B</option>
+                <option value="12">C</option>
+                <option value="8">D</option>
+                <option value="4">E</option>
+                <option value="0">S/U</option>
+            </select>
+
+            <select id="h2_2">
+                <option value="">H2 Subject 2</option>
+                <option value="20">A</option>
+                <option value="16">B</option>
+                <option value="12">C</option>
+                <option value="8">D</option>
+                <option value="4">E</option>
+                <option value="0">S/U</option>
+            </select>
+
+            <select id="h2_3">
+                <option value="">H2 Subject 3</option>
+                <option value="20">A</option>
+                <option value="16">B</option>
+                <option value="12">C</option>
+                <option value="8">D</option>
+                <option value="4">E</option>
+                <option value="0">S/U</option>
+            </select>
+        </div>
+
+        <button onclick="calculateUAS()">Calculate UAS</button>
+
+        <div id="result"></div>
+        <div id="message"></div>
+    </div>
+
+    <!-- COURSE -->
+    <div class="card">
+        <h2>📚 Course Planner</h2>
+
+        <input id="uni" placeholder="University">
+        <input id="course" placeholder="Course">
+        <input id="rp" type="number" placeholder="Required RP">
+        <input id="grades" placeholder="Required Grades (AAAA)">
+        <input id="link" placeholder="Course Link">
+        <textarea id="notes" placeholder="Write your thoughts, pros/cons..."></textarea>
+
+        <button onclick="addCourse()">Add Course</button>
+
+        <table id="courseTable">
+            <thead>
+                <tr>
+                    <th>Uni</th>
+                    <th>Course</th>
+                    <th>RP</th>
+                    <th>Grades</th>
+                    <th>Link</th>
+                    <th>Notes</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <!-- SCENARIO -->
+    <div class="card">
+        <h2>🧠 Scenario Planner</h2>
+
+        <input id="scenarioGrades" placeholder="Grades (ABB)">
+        <input id="scenarioPlan" placeholder="Plan (Apply Biz)">
+
+        <button onclick="addScenario()">Add Scenario</button>
+
+        <table id="scenarioTable">
+            <thead>
+                <tr>
+                    <th>Grades</th>
+                    <th>Plan</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
